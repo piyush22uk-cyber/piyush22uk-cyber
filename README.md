@@ -1,15 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E2D9F3,50:D6EAF8,100:D5F0E3&height=200&section=header&text=Pardeep%20Kumar&fontSize=46&fontColor=4A4E69&fontAlignY=36&desc=React%20Native%20Developer%20%C2%B7%20Mobile%20%2B%20Backend&descSize=17&descAlignY=58" width="100%" alt="Pardeep Kumar, React Native Developer, Mobile and Backend"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:E9E3FA,100:DDF3E8&height=180&text=Pardeep%20Kumar&fontSize=54&fontColor=24263A&fontAlignY=42&desc=React%20Native%20Developer%20%C2%B7%20Mobile%20%2B%20Backend&descSize=19&descAlignY=70" width="100%" alt="Pardeep Kumar, React Native Developer, Mobile and Backend"/>
 
-<img src="https://img.shields.io/badge/BCA-2026-E2D9F3?style=flat-square" alt="BCA 2026"/>
-<img src="https://img.shields.io/badge/Experience-Fresher-D6EAF8?style=flat-square" alt="Fresher"/>
-<img src="https://img.shields.io/badge/Open%20to-Junior%20Roles-D5F0E3?style=flat-square" alt="Open to junior roles"/>
+### I build complete mobile products, from app screens to the REST API
+
+`React Native` &nbsp; `Expo` &nbsp; `Node.js` &nbsp; `Express` &nbsp; `MongoDB`
+
+🟢 **Open to junior roles** &nbsp;·&nbsp; 🎓 **BCA 2026**
 
 <br/><br/>
 
-<a href="mailto:piyush22uk@gmail.com"><img src="https://img.shields.io/badge/Email-FADADD?style=for-the-badge&logo=gmail&logoColor=4A4E69" alt="Email"/></a>
-<a href="https://linkedin.com/in/pardeep-kumar-66aa67434"><img src="https://img.shields.io/badge/LinkedIn-D6EAF8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMTkiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiM0QTRFNjkiPmluPC90ZXh0Pjwvc3ZnPg==" alt="LinkedIn"/></a>
+<a href="mailto:piyush22uk@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-E9E3FA?style=for-the-badge&logo=gmail&logoColor=24263A" alt="Email me"/></a>
+<a href="https://linkedin.com/in/pardeep-kumar-66aa67434"><img src="https://img.shields.io/badge/LinkedIn-DCEDFA?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://github.com/piyush22uk-cyber?tab=repositories"><img src="https://img.shields.io/badge/View%20Projects-DDF3E8?style=for-the-badge&logo=github&logoColor=24263A" alt="View projects"/></a>
 
 </div>
 
@@ -90,7 +93,7 @@ JWT auth, role-based access, Firebase token check, stock validation, order flow,
 
 | Area | Technologies |
 |:--|:--|
-| **Mobile** | React Native · Expo · React Navigation · JavaScript (ES6) |
+| **Mobile** | React Native · Expo · React Navigation · JavaScript (ES6+) |
 | **Backend** | Node.js · Express.js · REST APIs |
 | **Database** | MongoDB · Mongoose |
 | **Auth** | JWT · bcrypt · Firebase Google Sign-in |
